@@ -6,18 +6,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](./LICENSE)
 ![Built with React + WebLLM](https://img.shields.io/badge/Built%20With-React%20%2B%20WebLLM-0ea5e9?style=flat-square)
 
-![Task Agent screenshot placeholder](./public/screenshot.png)
+![Task Agent: task list, calendar, and the local AI copilot adding a study session](./public/screenshot.png)
 
-### Screenshot Spec (for `public/screenshot.png`)
-
-- Capture at desktop size (recommended: 1440x900 or 1920x1080)
-- Show the `Today` dashboard and open agent panel in the same frame
-- Include one realistic conversation and at least one generated preview card
-- Keep visible UI elements: task categories, calendar widget, and floating agent button
-- Use neutral sample data (no personal emails, phone numbers, or private course info)
-- Prefer Chrome with clean light conditions and readable contrast
-- Export as PNG, name it exactly: `public/screenshot.png`
-- Recreate/regenerate guidance is available in `SCREENSHOT_PROMPT.md`
 
 ## The Problem
 
